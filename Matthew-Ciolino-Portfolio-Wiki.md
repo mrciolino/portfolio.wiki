@@ -1,5 +1,3 @@
-# Matthew Ciolino Portfolio Wiki
-
 This website text describes the process of creating a machine learning portfolio using React, Bootstrap, and AWS Amplify. The text also provides instructions for using the portfolio as a template, and a list of important files to look at if you want to customize it.
 
 ### New Paper Procedure
